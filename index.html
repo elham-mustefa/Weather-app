@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App — Open-Meteo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>Weather App</h1>
+      <p>Search any city using Open-Meteo (no API key required)</p>
+    </header>
+
+    <form id="search-form" class="search-form">
+      <input
+        id="city-input"
+        type="text"
+        placeholder="Enter city name (e.g., Addis Ababa, Adama, London)"
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="search-btn">Search</button>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <section id="result" class="card hidden">
+      <div class="card-top">
+        <div>
+          <h2 id="location-name"></h2>
+          <p id="coords" class="muted"></p>
+        </div>
+        <span id="time-badge" class="badge"></span>
+      </div>
+
+      <div class="metrics">
+        <div class="metric">
+          <span class="metric-label">Temperature (2m)</span>
+          <strong id="temperature" class="metric-value"></strong>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Wind Speed (10m)</span>
+          <strong id="wind-speed" class="metric-value"></strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
